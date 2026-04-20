@@ -1,0 +1,197 @@
+---
+import { Button } from './ui/button';
+---
+
+<section class="py-24 bg-surface-container-low" id="menu">
+	<div class="max-w-screen-2xl mx-auto px-6 md:px-12">
+		<div class="text-center mb-20">
+			<h2 class="text-5xl md:text-7xl font-bold text-primary mb-4">Daftar Menu Kami</h2>
+			<div class="w-24 h-1.5 bg-tertiary-container mx-auto rounded-full"></div>
+		</div>
+		<div class="grid md:grid-cols-2 gap-16">
+			<!-- Drinks -->
+			<div class="bg-surface-container-lowest p-8 md:p-12 rounded-xl shadow-sm border-t-8 border-primary flex flex-col">
+				<div class="flex items-center gap-4 mb-12">
+					<span class="material-symbols-outlined text-4xl text-primary">coffee</span>
+					<h3 class="text-3xl md:text-4xl font-bold text-primary">Minuman Khas</h3>
+				</div>
+				<div class="space-y-10 flex-1">
+					<div class="flex items-center gap-6 group">
+						<img
+							class="w-24 h-24 rounded-full object-cover ring-4 ring-surface-variant group-hover:scale-105 transition-transform"
+							data-alt="A traditional glass mug of rich black Indonesian coffee with a thick crema top sitting on a wooden saucer."
+							src="https://lh3.googleusercontent.com/aida-public/AB6AXuD8bpaUhnBLp--tpAeS0ohLtV5J3LFOx4o76-JNiyt_TLZCDPLPma0lB7531gQBGHFCEb9sxgpAA_y8rLBcKvOmFgfN6vCnlM61KFOTBrYxsa8_dbE4ulbk0yLtf0L6FHLlh2mcIEHDNpcxPBx1QuS1ruNN4waEqSQnLbGCA499-pgC41ScJLqXNQZ9fkQu8MY342jMOsj3GP27o2CyXGfEnwY9cDplBnHj9doTvIK7SOS57qPDkXISVSILxVvWEAoCWfQxRknMFFm0"
+						/>
+						<div class="flex-1">
+							<h4 class="text-2xl font-bold text-on-surface">Kopi Hitam</h4>
+							<p class="text-on-surface-variant">Robusta pilihan dengan aroma kuat.</p>
+						</div>
+						<span class="text-2xl font-serif font-bold text-primary">Rp 6rb</span>
+					</div>
+					<div class="flex items-center gap-6 group">
+						<img
+							class="w-24 h-24 rounded-full object-cover ring-4 ring-surface-variant group-hover:scale-105 transition-transform"
+							data-alt="A glass of traditional pulled coffee with milk, showing distinct layers of coffee and condensed milk."
+							src="https://lh3.googleusercontent.com/aida-public/AB6AXuDMc5_4lPIfTp_zeI369vZp78H5_urZelTtV7CxRYrfrI7dTxXn--uq3Ar2239NX9gkhLVuPCNieF6eHsLd35u61_FqCbRkkXHjAGe1X42b_voxKcZIYZ9s1UhX8ay9AZ7y8FcgZNEDdhPdyVEMXctvAR5uHw0bq0qVzZfnDChlCxMIoleUtsszWiusEvsCuLWlLCYEPRBya2t_jh3ThlgW4SzxnHugw8_eq72Hdt2aJy2IVM4Y-yP6BVqONQg3eWKQxiy1FtlagPdn"
+						/>
+						<div class="flex-1">
+							<h4 class="text-2xl font-bold text-on-surface">Kopi Susu</h4>
+							<p class="text-on-surface-variant">Perpaduan kopi dan kental manis legendaris.</p>
+						</div>
+						<span class="text-2xl font-serif font-bold text-primary">Rp 8rb</span>
+					</div>
+					<div class="flex items-center gap-6 group">
+						<img
+							class="w-24 h-24 rounded-full object-cover ring-4 ring-surface-variant group-hover:scale-105 transition-transform"
+							data-alt="Traditional hot tea served in a simple glass mug with steam rising and a slice of lime."
+							src="https://lh3.googleusercontent.com/aida-public/AB6AXuAm9tIPRIzHlI2j0N5X_cv9ovlJ3wIIVG3nnvEF15GSEGrn2JEMKBoA3n6ikTQsT8HXvmuqaZdzPTdMCiHqPbT0AQnGPN-El41eF10rKoRr52Ff8OmbvrgiScM1HkEx2YAoGL4auHKonkd5m96v6nuxP0nnQh_fgO1xSLpNkjDZhW-6UhoghmBqS7IjI8u2JcFvb495Cr3oZ2UlHZLG_FNZEkrUx_MfbMk8xMf08i7Hcpg7ImWLo7d7wMloVnoqL82x3WkPTtmZAP7k"
+						/>
+						<div class="flex-1">
+							<h4 class="text-2xl font-bold text-on-surface">Teh</h4>
+							<p class="text-on-surface-variant">Teh seduh wangi melati.</p>
+						</div>
+						<span class="text-2xl font-serif font-bold text-primary">Rp 5rb</span>
+					</div>
+
+					<!-- Extended Drinks (Hidden by default) -->
+					<div id="extended-drinks" class="hidden space-y-10 animate-in fade-in slide-in-from-top-4 duration-500">
+						<div class="flex items-center gap-6 group">
+							<div class="w-24 h-24 rounded-full bg-surface-variant flex items-center justify-center ring-4 ring-surface-variant group-hover:scale-105 transition-transform">
+								<span class="material-symbols-outlined text-4xl text-primary opacity-50">water_drop</span>
+							</div>
+							<div class="flex-1">
+								<h4 class="text-2xl font-bold text-on-surface">Teh Telur</h4>
+								<p class="text-on-surface-variant">Minuman energi khas Padang perpaduan teh kuat dan kuning telur.</p>
+							</div>
+							<span class="text-2xl font-serif font-bold text-primary">Rp 15rb</span>
+						</div>
+						<div class="flex items-center gap-6 group">
+							<div class="w-24 h-24 rounded-full bg-surface-variant flex items-center justify-center ring-4 ring-surface-variant group-hover:scale-105 transition-transform">
+								<span class="material-symbols-outlined text-4xl text-primary opacity-50">ac_unit</span>
+							</div>
+							<div class="flex-1">
+								<h4 class="text-2xl font-bold text-on-surface">Es Kosong</h4>
+								<p class="text-on-surface-variant">Air putih es dingin yang menyegarkan dahaga.</p>
+							</div>
+							<span class="text-2xl font-serif font-bold text-primary">Rp 2rb</span>
+						</div>
+					</div>
+				</div>
+
+				<Button id="toggle-drinks-btn" variant="outline" className="w-full mt-12 py-6 text-lg border-primary text-primary hover:bg-primary/10">
+					Lihat Pilihan Minuman Lainnya <span class="material-symbols-outlined ml-2 transition-transform duration-300" id="drinks-icon">expand_more</span>
+				</Button>
+			</div>
+
+			<!-- Food -->
+			<div class="bg-surface-container-lowest p-8 md:p-12 rounded-xl shadow-sm border-t-8 border-secondary flex flex-col">
+				<div class="flex items-center gap-4 mb-12">
+					<span class="material-symbols-outlined text-4xl text-secondary">restaurant</span>
+					<h3 class="text-3xl md:text-4xl font-bold text-secondary">Makanan Pengenyang</h3>
+				</div>
+				<div class="space-y-10 flex-1">
+					<div class="flex items-center gap-6 group">
+						<img
+							class="w-24 h-24 rounded-full object-cover ring-4 ring-surface-variant group-hover:scale-105 transition-transform"
+							data-alt="Generous portion of Nasi Ampera with various side dishes including rendang, vegetables, and sambal on a banana leaf."
+							src="https://lh3.googleusercontent.com/aida-public/AB6AXuAx3pCLycqSwdPqGT9DfcAd-bQUjejUwTnPGDXCa19Ev-N8cJ2nzJEadU0QPpkTVq2qFM_kyv1sEBMP6DBz_EfRMJZG12W6AqvQNVtQ3kxrxfXat1SSDMpPw50F7Ljyyu-kvdoNu21XwYkUQpaMy2ry_TErLZKk__ORXKkPopp2mHsjlVDEncBpuXsuECRQj7nXcz97_6EzpeF76MjVOQqIzcv3V_7Gx1gexQEqBv-4zoLwKNTZSkXhhd_Yew_BghxyRfBoMgTrr6_S"
+						/>
+						<div class="flex-1">
+							<h4 class="text-2xl font-bold text-on-surface">Nasi Ampera</h4>
+							<p class="text-on-surface-variant">Porsi kuli dengan lauk lengkap.</p>
+						</div>
+						<span class="text-2xl font-serif font-bold text-secondary">Rp 20rb</span>
+					</div>
+					<div class="flex items-center gap-6 group">
+						<img
+							class="w-24 h-24 rounded-full object-cover ring-4 ring-surface-variant group-hover:scale-105 transition-transform"
+							data-alt="Steaming bowl of spicy Mie Rebus with egg, vegetables, and crackers on top."
+							src="https://lh3.googleusercontent.com/aida-public/AB6AXuCHVPvEGOFRt0ZI8JOe_mAHiIPmmg1sSqWpkKn50Pf1mS_9cXo3cf5ptMckKL5I0tpVaE0bsWleSb1AKwIjzAAyvDRmWLqk7xe77FX4y_eFJ3XVzUFf7ElKqDoICTwrcb8ORVkPE1pep12sXi4e0KmXllY2M99ypXuTA7FiFngSXqrVdB2DMIDcNEAmeVFD_NYcHt06wJPNKocGfU1EMhT_Z-aJe99fm4_r9fG8hHj6oYhlizNuC-YF5-i2d_m8PWD4kEU9UcRUP-mx"
+						/>
+						<div class="flex-1">
+							<h4 class="text-2xl font-bold text-on-surface">Mie Rebus</h4>
+							<p class="text-on-surface-variant">Mie kuning gurih dengan telur setengah matang.</p>
+						</div>
+						<span class="text-2xl font-serif font-bold text-secondary">Rp 15rb</span>
+					</div>
+					<div class="flex items-center gap-6 group">
+						<img
+							class="w-24 h-24 rounded-full object-cover ring-4 ring-surface-variant group-hover:scale-105 transition-transform"
+							data-alt="Platter of Indonesian fried rice with a sunny-side-up egg, cucumbers, and prawn crackers."
+							src="https://lh3.googleusercontent.com/aida-public/AB6AXuBWzawsdiCpVN5L518WsYRHlEizCzRrfA9D-zSMMCr9RWjPd8bnBoVWUnmtZwbJn75hCDthlJa6GcardQFL-vk1T362KnR9PIDGtxYi51nU0gKbABn03YGgc-h8vbojPGi_K4MkFhZDT8sFQlIhQ6zBpnNB7fz39D6csTrsL2uvIqnSPg3isyLFWeAmbvpwszNIHPQaRoH6hCD0csUq4nTyUHPFWfERuNa2XGcMw1UgM77mAzpDKZMPMJoAGjJV21RLXtrGM8qoLI_b"
+						/>
+						<div class="flex-1">
+							<h4 class="text-2xl font-bold text-on-surface">Nasi Goreng</h4>
+							<p class="text-on-surface-variant">Nasi goreng kampung bumbu spesial.</p>
+						</div>
+						<span class="text-2xl font-serif font-bold text-secondary">Rp 18rb</span>
+					</div>
+
+					<!-- Extended Foods (Hidden by default) -->
+					<div id="extended-foods" class="hidden space-y-10 animate-in fade-in slide-in-from-top-4 duration-500 mt-10">
+						<div class="flex items-center gap-6 group">
+							<div class="w-24 h-24 rounded-full bg-surface-variant flex items-center justify-center ring-4 ring-surface-variant group-hover:scale-105 transition-transform">
+								<span class="material-symbols-outlined text-4xl text-secondary opacity-50">ramen_dining</span>
+							</div>
+							<div class="flex-1">
+								<h4 class="text-2xl font-bold text-on-surface">Mie Goreng Telur</h4>
+								<p class="text-on-surface-variant">Mie goreng kering bumbu pedas manis.</p>
+							</div>
+							<span class="text-2xl font-serif font-bold text-secondary">Rp 15rb</span>
+						</div>
+						<div class="flex items-center gap-6 group">
+							<div class="w-24 h-24 rounded-full bg-surface-variant flex items-center justify-center ring-4 ring-surface-variant group-hover:scale-105 transition-transform">
+								<span class="material-symbols-outlined text-4xl text-secondary opacity-50">breakfast_dining</span>
+							</div>
+							<div class="flex-1">
+								<h4 class="text-2xl font-bold text-on-surface">Roti Bakar Kampung</h4>
+								<p class="text-on-surface-variant">Roti tebal dengan olesan selai srikaya buatan rumahan.</p>
+							</div>
+							<span class="text-2xl font-serif font-bold text-secondary">Rp 12rb</span>
+						</div>
+					</div>
+				</div>
+
+				<Button id="toggle-foods-btn" variant="outline" className="w-full mt-12 py-6 text-lg border-secondary text-secondary hover:bg-secondary/10">
+					Lihat Pilihan Makanan Lainnya <span class="material-symbols-outlined ml-2 transition-transform duration-300" id="foods-icon">expand_more</span>
+				</Button>
+			</div>
+		</div>
+	</div>
+</section>
+
+<script>
+	const toggleDrinksBtn = document.getElementById('toggle-drinks-btn');
+	const extendedDrinks = document.getElementById('extended-drinks');
+	const drinksIcon = document.getElementById('drinks-icon');
+
+	const toggleFoodsBtn = document.getElementById('toggle-foods-btn');
+	const extendedFoods = document.getElementById('extended-foods');
+	const foodsIcon = document.getElementById('foods-icon');
+
+	if (toggleDrinksBtn && extendedDrinks && drinksIcon) {
+		toggleDrinksBtn.addEventListener('click', () => {
+			const isHidden = extendedDrinks.classList.contains('hidden');
+			if (isHidden) {
+				extendedDrinks.classList.remove('hidden');
+				toggleDrinksBtn.innerHTML = `Sembunyikan Minuman <span class="material-symbols-outlined ml-2 transform rotate-180 transition-transform duration-300">expand_less</span>`;
+			} else {
+				extendedDrinks.classList.add('hidden');
+				toggleDrinksBtn.innerHTML = `Lihat Pilihan Minuman Lainnya <span class="material-symbols-outlined ml-2 transition-transform duration-300">expand_more</span>`;
+			}
+		});
+	}
+
+	if (toggleFoodsBtn && extendedFoods && foodsIcon) {
+		toggleFoodsBtn.addEventListener('click', () => {
+			const isHidden = extendedFoods.classList.contains('hidden');
+			if (isHidden) {
+				extendedFoods.classList.remove('hidden');
+				toggleFoodsBtn.innerHTML = `Sembunyikan Makanan <span class="material-symbols-outlined ml-2 transform rotate-180 transition-transform duration-300">expand_less</span>`;
+			} else {
+				extendedFoods.classList.add('hidden');
+				toggleFoodsBtn.innerHTML = `Lihat Pilihan Makanan Lainnya <span class="material-symbols-outlined ml-2 transition-transform duration-300">expand_more</span>`;
+			}
+		});
+	}
+</script>

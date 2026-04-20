@@ -1,0 +1,43 @@
+---
+import { Button } from './ui/button';
+---
+
+<header class="bg-[#fdf9ee] dark:bg-[#1c1c15] sticky top-0 z-50 transition-colors duration-300">
+	<div class="flex justify-between items-center w-full px-6 md:px-12 py-6 max-w-screen-2xl mx-auto">
+		<a href="#" class="flex items-center gap-3 hover:opacity-90 transition-opacity">
+			<img src="/logo.png" alt="Logo Kedai Kopi Ajo" class="h-12 w-auto object-contain drop-shadow-md" />
+			<div class="text-3xl font-bold font-serif text-[#442a22] dark:text-[#fdf9ee]">
+				Kedai Kopi Ajo
+			</div>
+		</a>
+		<nav class="hidden md:flex items-center gap-8">
+			<a
+				class="text-[#442a22] dark:text-[#fdf9ee] border-b-4 border-[#402e00] font-bold pb-2 hover:text-[#1b6d24] transition-all"
+				href="#"
+			>
+				Beranda
+			</a>
+			<a
+				class="text-[#442a22]/80 dark:text-[#fdf9ee]/80 font-medium pb-2 hover:text-[#1b6d24] transition-all"
+				href="#menu"
+			>
+				Daftar Menu
+			</a>
+			<a
+				class="text-[#442a22]/80 dark:text-[#fdf9ee]/80 font-medium pb-2 hover:text-[#1b6d24] transition-all"
+				href="#suasana"
+			>
+				Suasana
+			</a>
+			<a
+				class="text-[#442a22]/80 dark:text-[#fdf9ee]/80 font-medium pb-2 hover:text-[#1b6d24] transition-all"
+				href="#lokasi"
+			>
+				Lokasi
+			</a>
+		</nav>
+		<Button asChild className="px-8 py-6 rounded-md font-bold hover:scale-95 transition-transform text-base bg-primary text-on-primary hover:bg-primary/90">
+			<a href="https://wa.me/yournumber">WhatsApp Kami</a>
+		</Button>
+	</div>
+</header>
