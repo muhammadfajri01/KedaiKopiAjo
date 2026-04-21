@@ -1,43 +1,135 @@
-# Astro Starter Kit: Minimal
+# ☕ Kedai Kopi Ajo – Landing Page
 
-```sh
-pnpm create astro@latest -- --template minimal
+Website landing page untuk UMKM **Kedai Kopi Ajo**, dirancang dengan pendekatan **tenang, hangat, dan elegan** untuk menciptakan pengalaman yang nyaman bagi pengunjung dari berbagai kalangan, khususnya pria dewasa.
+
+---
+
+## 🎯 Overview
+
+Project ini merupakan implementasi frontend modern yang berfokus pada:
+
+- Tampilan **minimalis & berkelas**
+- Performa cepat
+- Struktur kode yang scalable
+
+Website ini mensimulasikan kebutuhan bisnis kedai kopi dalam bentuk landing page yang informatif dan menarik.
+
+---
+
+## 🧠 Konsep Desain
+
+Mengangkat nuansa:
+
+- **Rustic & klasik** (terinspirasi dari kedai kopi tradisional)
+- **Warm & calm** (tidak terlalu ramai secara visual)
+- **User-friendly** untuk berbagai rentang usia
+
+---
+
+## ⚙️ Tech Stack
+
+- **Astro** – Static site generator (performa tinggi)
+- **React** – Komponen interaktif
+- **Tailwind CSS** – Utility-first styling
+- **pnpm** – Package manager
+
+---
+
+## ✨ Features
+
+- Responsive design (mobile & desktop)
+- Hero section dengan image background
+- Section:
+  - About
+  - Menu
+  - Suasana (Indoor & Outdoor)
+  - Contact
+
+- Optimasi gambar (WebP & compression)
+- Clean UI & UX
+
+---
+
+## 📁 Project Structure
+
+```bash
+src/
+├── components/
+├── sections/
+├── layouts/
+├── pages/
+├── assets/
 ```
 
-> 🧑‍🚀 **Seasoned astronaut?** Delete this file. Have fun!
+---
 
-## 🚀 Project Structure
+## 🚀 Getting Started
 
-Inside of your Astro project, you'll see the following folders and files:
+### 1. Clone Repository
 
-```text
-/
-├── public/
-├── src/
-│   └── pages/
-│       └── index.astro
-└── package.json
+```bash
+git clone https://github.com/username/kedai-ajo.git
+cd kedai-ajo
 ```
 
-Astro looks for `.astro` or `.md` files in the `src/pages/` directory. Each page is exposed as a route based on its file name.
+### 2. Install Dependencies
 
-There's nothing special about `src/components/`, but that's where we like to put any Astro/React/Vue/Svelte/Preact components.
+```bash
+pnpm install
+```
 
-Any static assets, like images, can be placed in the `public/` directory.
+### 3. Run Development Server
 
-## 🧞 Commands
+```bash
+pnpm dev
+```
 
-All commands are run from the root of the project, from a terminal:
+Open:
 
-| Command                   | Action                                           |
-| :------------------------ | :----------------------------------------------- |
-| `pnpm install`             | Installs dependencies                            |
-| `pnpm dev`             | Starts local dev server at `localhost:4321`      |
-| `pnpm build`           | Build your production site to `./dist/`          |
-| `pnpm preview`         | Preview your build locally, before deploying     |
-| `pnpm astro ...`       | Run CLI commands like `astro add`, `astro check` |
-| `pnpm astro -- --help` | Get help using the Astro CLI                     |
+```
+http://localhost:4321
+```
 
-## 👀 Want to learn more?
+---
 
-Feel free to check [our documentation](https://docs.astro.build) or jump into our [Discord server](https://astro.build/chat).
+## 📦 Build
+
+```bash
+pnpm build
+```
+
+Output akan berada di folder:
+
+```
+dist/
+```
+
+---
+
+## 🌐 Live Demo
+
+👉 https://your-vercel-link.vercel.app
+
+---
+
+## 📌 Future Improvements
+
+- Integrasi backend (API / CMS)
+- Dashboard admin
+- Fitur pemesanan / reservasi
+- Dark mode
+- SEO optimization
+
+---
+
+## 👤 Author
+
+**Fajri**
+
+---
+
+## ⭐ Notes
+
+Project ini dibuat sebagai bagian dari pengembangan portfolio frontend dan dapat dikembangkan lebih lanjut menjadi sistem yang lebih kompleks.
+
+Jika project ini bermanfaat, jangan lupa ⭐ repository ini 🙌
