@@ -1,13 +1,15 @@
 ---
+import { Image } from 'astro:assets';
+import backgroundHero from '../assets/backgroundHero.jpeg';
 import { Button } from './ui/button';
 ---
 
 <section class="relative min-h-[870px] flex items-center overflow-hidden">
 	<div class="absolute inset-0 z-0">
-		<img
+		<Image
+			src={backgroundHero}
+			alt="Atmospheric wide shot of a traditional Indonesian warkop with morning sunlight streaming through windows and steam rising from coffee cups on rustic wooden tables."
 			class="w-full h-full object-cover brightness-[0.4]"
-			data-alt="Atmospheric wide shot of a traditional Indonesian warkop with morning sunlight streaming through windows and steam rising from coffee cups on rustic wooden tables."
-			src="https://lh3.googleusercontent.com/aida-public/AB6AXuBpWzCbvzQHq_Dqan6hbFW1EFHFnJugf1W5B0grMT_ZYbiz6ZWovL8E115UGlIFfSn-mxa8tqGXgxqCmRNGCwxS6ibihyCdEhY3bzEs6nKJtuOfXzKXUp6bZ_mG0-v-N3HI1XgvP5UjMyZsQ7-A13cTnvCW1e8J_79YKB1XIgs2nuRvWUgp8EU7KS8I9lXF6uWO8eWSLbHlqUpaoAZnYnzpslAXl0pSUrOJid7rgzk2F3Vr1cXnZJLBvZltrtvW52giLzhKgBdmMd7p"
 		/>
 	</div>
 	<div class="relative z-10 max-w-screen-2xl mx-auto px-6 md:px-12 w-full">
