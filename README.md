@@ -108,7 +108,7 @@ dist/
 
 ## 🌐 Live Demo
 
-👉 https://your-vercel-link.vercel.app
+👉 https://kedai-kopi-ajo.vercel.app/
 
 ---
 
